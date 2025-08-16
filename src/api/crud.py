@@ -6,6 +6,8 @@ from sqlalchemy import func, cast, Date, text
 from .database import SessionLocal
 from .models import FctMessage, DimChannel
 
+
+
 def get_top_products(limit: int = 10):
     session = SessionLocal()
     try:
